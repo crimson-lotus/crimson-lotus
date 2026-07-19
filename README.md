@@ -25,51 +25,20 @@ My experience in digital analytics has helped me develop a data-driven mindset f
 Building end-to-end data solutions, from data collection and preprocessing to predictive modeling, automation, and deployment.
 
 ---
+## Education
 
+**Hacktiv8 – Full-Time Data Science Bootcamp**
+
+**Core Competencies:** Data Wrangling, Data Visualization, Statistical Analysis, SQL, Machine Learning, Deep Learning, Natural Language Processing (NLP), Feature Engineering, and A/B Testing.
+
+---
 ## Skills
 
-### Programming Languages
-- Python
-- SQL
-
-### Data Analysis & Visualization
-- Pandas
-- NumPy
-- Matplotlib
-- Tableau
-- Microsoft Excel
-
-### Machine Learning
-- Scikit-learn
-- Logistic Regression
-- Decision Tree
-- Random Forest
-- Support Vector Machine (SVM)
-- Clustering
-- Feature Engineering
-- Model Evaluation
-
-### AI & Deep Learning
-- OpenAI API
-- LangChain
-- Computer Vision
-- OCR (Google Vision API)
-- Natural Language Processing (NLP)
-
-### Data Engineering
-- Apache Airflow
-- PostgreSQL
-- Elasticsearch
-- ETL Pipeline Development
-- Data Validation
-- Workflow Automation
-
-### Tools
-- Git
-- GitHub
-- Jupyter Notebook
-- VS Code
-
+- **Languages:** Python, SQL
+- **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Tableau
+- **Database:** PostgreSQL, MySQL
+- **Machine Learning & AI:** Supervised & Unsupervised Learning, NLP, Computer Vision, LLMs, LangChain, OpenAI
+- **Data Engineering:** ETL Development, Apache Airflow, Elasticsearch, Data Wrangling
 ---
 
 ## Connect
